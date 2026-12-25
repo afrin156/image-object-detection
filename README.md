@@ -1,16 +1,22 @@
 # AI-Powered Image Classification and Object Detection System
 
-Detects and labels objects in uploaded images with a pretrained YOLO11n model, showing boxes and confidence scores.
+Identifies objects in uploaded images using a pretrained YOLO11n model.
 
-**Tech:** Python, PyTorch, OpenCV, YOLO, NumPy, Streamlit
+## Technologies
+Python, PyTorch, OpenCV, YOLO, NumPy, Streamlit
 
-## Run
+## Features
+- Image preprocessing and resizing
+- Bounding boxes, labels and confidence scores
+- Adjustable confidence threshold
+- Evaluation script for precision, recall and mAP
+
+## How to Run
 ```bash
 pip install -r requirements.txt
 streamlit run app.py
 python evaluate.py
 ```
 
-## Evaluation
-`evaluate.py` uses the labelled COCO128 sample. These images come from COCO training data, so
-scores are optimistic and are not an independent test.
+## Note
+The default evaluation uses COCO128, which comes from the model's training data, so scores are optimistic.
